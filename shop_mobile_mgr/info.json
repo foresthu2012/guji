@@ -1,0 +1,11 @@
+{
+  "title": "移动端店铺管理",
+  "desc": "在手机上管理店铺：查看数据概览、处理订单、管理商品",
+  "key": "shop_mobile_mgr",
+  "version": "1.0.0",
+  "author": "niucloud",
+  "url": "https://www.niucloud.com",
+  "type": "addon",
+  "support_app": "",
+  "support_version": "1.6.0"
+}
