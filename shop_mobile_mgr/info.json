@@ -6,6 +6,7 @@
   "author": "niucloud",
   "url": "https://www.niucloud.com",
   "type": "addon",
-  "support_app": "",
+  "support_app": "shop",
+  "compile": [],
   "support_version": "1.6.0"
 }

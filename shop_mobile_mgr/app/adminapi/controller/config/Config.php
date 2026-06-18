@@ -42,7 +42,7 @@ class Config extends BaseAdminController
             [ 'allow_order_process', 1 ],
             [ 'allow_goods_edit', 1 ],
         ]);
-        validate(ConfigValidate::class)->scene('set')->check($data);
+        $this->validate($data, ConfigValidate::class . '.set');
         ( new ConfigService() )->setConfig($data);
         return success('SUCCESS');
     }
